@@ -1,0 +1,12 @@
+dot product == producto escalar
+
+v = (a,b,c)
+w = (d,e,f)
+v . w = ad + be + cf = N
+
+
+receptive field size: filtro de 3x3 pues 9 size
+
+kernel: matriz de pesos pequeña (el filtro)
+
+ReLU activation function : Es una función de activación no lineal definida así: ReLU(x)=max(0,x) Si x > 0 → devuelve x si x ≤ 0 → devuelve 0
